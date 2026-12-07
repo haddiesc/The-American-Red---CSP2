@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" role="img" aria-label="Decorative forest landscape illustration">
+ <rect width="1000" height="650" fill="#263B2E"/>
+ <circle cx="770" cy="150" r="76" fill="#B96845" opacity=".75"/>
+ <path d="M0 400L180 240 320 345 485 210 690 370 850 255 1000 355V650H0Z" fill="#78836B"/>
+ <path d="M0 465L180 390 345 490 580 350 745 470 1000 365V650H0Z" fill="#4A5946"/>
+ <g fill="#263B2E"><path d="M0 540L70 400 140 540H100L165 650H0Z"/><path d="M140 650L235 430 330 650Z"/><path d="M700 650L820 360 940 650Z"/><path d="M850 650L960 410 1070 650Z"/></g>
+ <path d="M0 615Q280 535 520 600T1000 560V650H0Z" fill="#35342F"/>
+ <text x="500" y="610" text-anchor="middle" fill="#EDE7D9" font-family="Arial,sans-serif" font-size="15" letter-spacing="4">OFFLINE IMAGE PLACEHOLDER</text>
+</svg>

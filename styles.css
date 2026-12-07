@@ -1,0 +1,581 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: rgb(251, 249, 244);
+  color: rgb(53, 52, 47);
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+main {
+  display: block;
+}
+
+h1, h2, h3, p, figure {
+  margin-top: 0;
+}
+
+h1, h2, h3 {
+  line-height: 1.15;
+  color: rgb(38, 59, 46);
+}
+
+h1, h2 {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 3.2rem;
+  margin-bottom: 18px;
+}
+
+h2 {
+  font-size: 2.1rem;
+  margin-bottom: 16px;
+}
+
+h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 16px;
+}
+
+a {
+  color: rgb(38, 59, 46);
+}
+
+a:hover {
+  color: rgb(140, 67, 40);
+}
+
+a:focus, summary:focus {
+  outline: 3px solid rgb(185, 104, 69);
+  outline-offset: 4px;
+}
+
+.wrap {
+  width: 90%;
+  max-width: 1150px;
+  margin: 0 auto;
+}
+
+.section {
+  padding: 54px 0;
+}
+
+.section + .section {
+  border-top: 1px solid rgb(217, 210, 195);
+}
+
+.kicker {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: rgb(140, 67, 40);
+  background-color: rgb(241, 226, 213);
+  padding: 5px 12px;
+  border-radius: 20px;
+  margin-bottom: 14px;
+}
+
+.lead {
+  font-size: 1.15rem;
+  max-width: 720px;
+}
+
+.section-heading {
+  max-width: 750px;
+  margin-bottom: 28px;
+}
+
+.section-heading p {
+  margin-bottom: 0;
+}
+
+.small, figcaption {
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+figcaption {
+  padding-top: 8px;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 10px;
+  padding: 10px;
+  background-color: rgb(237, 231, 217);
+  color: rgb(38, 59, 46);
+  z-index: 10;
+}
+
+.skip-link:focus {
+  top: 10px;
+
+/* Header & Navigation */
+.site-header {
+  background-color: rgb(251, 249, 244);
+  color: rgb(38, 59, 46);
+  border-bottom: 1px solid rgb(217, 210, 195);
+}
+
+.header-inner {
+  min-height: 92px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.25rem;
+  font-weight: bold;
+  text-decoration: none;
+  color: rgb(38, 59, 46);
+  line-height: 1.15;
+}
+
+.brand:hover {
+  color: rgb(140, 67, 40);
+}
+
+.brand-mark {
+  display: block;
+  width: 58px;
+  height: 58px;
+  flex-shrink: 0;
+}
+
+.brand small {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: normal;
+  margin-top: 5px;
+}
+
+.main-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.main-nav a {
+  display: block;
+  color: rgb(38, 59, 46);
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 24px;
+  font-size: 0.88rem;
+  font-weight: bold;
+}
+
+.main-nav a:hover {
+  background-color: rgb(237, 231, 217);
+}
+
+.main-nav a[aria-current="page"] {
+  color: rgb(237, 231, 217);
+  background-color: rgb(38, 59, 46);
+}
+
+/* Buttons & Links */
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 20px;
+  background-color: rgb(38, 59, 46);
+  color: rgb(237, 231, 217);
+  border: 2px solid rgb(38, 59, 46);
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 0.88rem;
+  border-radius: 9px;
+}
+
+.button:hover {
+  background-color: rgb(53, 52, 47);
+  border-color: rgb(53, 52, 47);
+  color: white;
+}
+
+.button.secondary {
+  background-color: transparent;
+  color: rgb(38, 59, 46);
+}
+
+.button.secondary:hover {
+  background-color: rgb(38, 59, 46);
+  color: rgb(237, 231, 217);
+}
+
+.text-link {
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+/* Photos */
+.photo {
+  min-height: 230px;
+  background-color: rgb(38, 59, 46);
+  background-image: url('images/forest-fallback.svg');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.photo-wolf{ 
+  background-image: url('https://www.fws.gov/sites/default/files/styles/max_1300x1300/public/2022-09/Wolf%201743F.jpg?itok=z9GOoODR'), url('images/forest-fallback.svg');
+}
+.photo-portrait{ 
+  background-image: url('https://www.fws.gov/sites/default/files/styles/max_1300x1300/public/2021-11/Red-wolf-face-Credit-B%20Bartel.jpg?itok=Cesa-0NU'), url('images/forest-fallback.svg'); 
+  background-position: center 40%;
+}
+.photo-pup{ 
+  background-image: url('https://www.fws.gov/sites/default/files/styles/max_1300x1300/public/banner_images/2022-04/pup_foster.jpg?itok=IORB2kkl'), url('images/forest-fallback.svg');
+  background-position: center 40%;
+}
+.photo-map { 
+  background-image: url('https://www.fws.gov/sites/default/files/styles/max_1300x1300/public/images/2025-02/updated_redwolf_10_j_map_february_26_2025.jpg?itok=R3oYBIdg'), url('images/forest-fallback.svg');
+  background-size: contain; 
+  background-color: rgb(237, 231, 217); min-height: 320px;
+}
+.photo-captive { background-image: url('https://www.fws.gov/sites/default/files/styles/max_1300x1300/public/images/1992-01/5051.JPG?itok=yWZBRio0'), url('images/forest-fallback.svg'); }
+
+.infocard {
+  background-color: rgb(251, 249, 244);
+  color: rgb(53, 52, 47);
+  padding: 24px 0 0;
+}
+
+.infocard-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  min-height: 420px;
+  background-color: rgb(237, 231, 217);
+  border-radius: 24px;
+  overflow: hidden;
+  padding: 16px;
+}
+
+.infocard-image {
+  padding: 36px 34px;
+  align-self: center;
+}
+
+.infocard .kicker {
+  background-color: rgb(250, 242, 232);
+}
+
+.infocard p {
+  max-width: 560px;
+}
+
+.format-visual {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  border-radius: 16px;
+  overflow: hidden;
+  background-color: rgb(251, 249, 244);
+}
+
+.format-visual .photo {
+  flex: 1;
+  min-height: 380px;
+}
+
+.format-visual figcaption {
+  padding: 10px 14px;
+  background-color: rgb(251, 249, 244);
+  color: rgb(53, 52, 47);
+}
+
+.format-visual figcaption a {
+  color: inherit;
+}
+
+.scientific-name {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 1.25rem;
+  margin-top: -7px;
+}
+
+/* Stats */
+.stats-band {
+  background-color: rgb(251, 249, 244);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  padding-top: 22px;
+}
+
+.stat-card {
+  padding: 20px;
+  background-color: white;
+  border: 1px solid rgb(217, 210, 195);
+  border-radius: 14px;
+}
+
+.stat-card strong {
+  display: block;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  color: rgb(38, 59, 46);
+  font-size: 1.9rem;
+  line-height: 1.2;
+  margin-bottom: 6px;
+}
+
+.stat-card span {
+  display: block;
+  font-size: 0.85rem;
+}
+
+/* Layouts & Cards */
+.two-col, .three-col, .four-col {
+  display: grid;
+  gap: 24px;
+  align-items: start;
+}
+
+.two-col {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.three-col {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.four-col {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 42px;
+}
+
+.split figure {
+  margin: 0;
+}
+
+.split .photo {
+  min-height: 300px;
+  border-radius: 18px;
+}
+
+.card {
+  background-color: white;
+  border: 1px solid rgb(217, 210, 195);
+  border-radius: 16px;
+  padding: 24px;
+  height: 100%;
+  box-shadow: 0 4px 14px rgba(38, 59, 46, 0.05);
+}
+
+.card p {
+  font-size: 0.95rem;
+}
+
+.card .number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: rgb(241, 226, 213);
+  color: rgb(140, 67, 40);
+  font-size: 0.82rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.story-card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgb(217, 210, 195);
+  background-color: white;
+  height: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.story-card .photo {
+  min-height: 200px;
+}
+
+.card-body {
+  padding: 22px;
+  flex: 1;
+}
+
+.card-body .text-link {
+  display: inline-block;
+  margin-top: 5px;
+}
+
+/* Page Index & Lists */
+.page-index {
+  background-color: rgb(251, 249, 244);
+}
+
+.page-index .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid rgb(217, 210, 195);
+}
+
+.page-index strong {
+  text-transform: uppercase;
+  font-size: 0.72rem;
+}
+
+.page-index a {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+  background-color: rgb(237, 231, 217);
+  padding: 5px 12px;
+  border-radius: 20px;
+}
+
+.page-index a:hover {
+  text-decoration: underline;
+}
+
+.fact-list {
+  padding-left: 20px;
+  margin: 14px 0 0;
+}
+
+.fact-list li {
+  padding: 5px 0;
+}
+
+.fact-list li::marker {
+  color: rgb(140, 67, 40);
+}
+
+.feature {
+  padding: 30px;
+  background-color: rgb(232, 235, 221);
+  border: 1px solid rgb(196, 204, 185);
+  border-radius: 16px;
+}
+
+.feature h2, .feature h3 {
+  margin-bottom: 10px;
+}
+
+.feature p:last-child {
+  margin-bottom: 0;
+}
+
+.food-web {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto 1fr;
+  gap: 12px;
+  align-items: center;
+  text-align: center;
+  margin: 25px 0;
+}
+
+.food-web div {
+  padding: 25px 12px;
+  background-color: rgb(38, 59, 46);
+  color: rgb(237, 231, 217);
+  min-height: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+}
+
+.food-web span {
+  font-size: 1.6rem;
+  color: rgb(140, 67, 40);
+}
+
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 25px;
+}
+
+.timeline article {
+  background-color: white;
+  border: 1px solid rgb(217, 210, 195);
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.timeline strong {
+  display: block;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  font-weight: bold;
+  font-size: 1.9rem;
+  color: rgb(38, 59, 46);
+  margin-bottom: 8px;
+}
+
+.cta {
+  background-color: rgb(237, 231, 217);
+  padding: 35px;
+  border: 1px solid rgb(217, 210, 195);
+  border-radius: 20px;
+}
+
+.cta p {
+  max-width: 720px;
+}
+
+.source-list {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.source-list li {
+  margin-bottom: 10px;
+  word-wrap: break-word;
+}
+
+.source-note {
+  font-size: 0.82rem;
+  margin-top: 20px;
+}
