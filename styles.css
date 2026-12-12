@@ -127,7 +127,7 @@ figcaption {
 .skip-link:focus {
   top: 10px;
 }
-/* Header & Navigation */
+
 .site-header {
   background-color: rgb(251, 249, 244);
   color: rgb(38, 59, 46);
@@ -197,7 +197,7 @@ figcaption {
   background-color: rgb(38, 59, 46);
 }
 
-/* Buttons & Links */
+
 .actions {
   display: flex;
   flex-wrap: wrap;
@@ -238,7 +238,7 @@ figcaption {
   font-size: 0.9rem;
 }
 
-/* Photos */
+
 .photo {
   min-height: 230px;
   background-color: rgb(38, 59, 46);
@@ -327,7 +327,7 @@ figcaption {
   margin-top: -7px;
 }
 
-/* Stats */
+
 .stats-band {
   background-color: rgb(251, 249, 244);
 }
@@ -360,7 +360,7 @@ figcaption {
   font-size: 0.85rem;
 }
 
-/* Layouts & Cards */
+
 .two-col, .three-col, .four-col {
   display: grid;
   gap: 24px;
@@ -446,7 +446,6 @@ figcaption {
   margin-top: 5px;
 }
 
-/* Page Index & Lists */
 .page-index {
   background-color: rgb(251, 249, 244);
 }
@@ -578,4 +577,189 @@ figcaption {
 .source-note {
   font-size: 0.82rem;
   margin-top: 20px;
+}
+
+.site-footer{
+  background: rgb(38, 59, 46);
+  color:rgb(237,231,217);
+  padding: 42px 0 20px; border-top:0;
+}
+
+.footer-grid {
+  display: grid; grid-template-columns: 1.35fr repeat(4, 1fr); gap: 24px;
+}
+
+.sit-footer h2{
+  color: rgb(237,231,217)
+  font: bold .93rem Arial, sans-serif;
+  margin-bottom: 12px
+}
+
+.site-footer ul{ margin: 0; padding: 0; list-style: none;m}
+.site-footer li{ margin: 4px 0;}
+.site-footer a{ color: rgb(237, 231, 217); text-decoration: none; }
+.site-footer li a{ font-size: .83rem; }
+.site-footer a:hover{ text-decoration: underline; }
+.site-footer .brand{ color: rgb(237, 231, 217); }
+.footer-about p{
+  font-size: .8rem;
+  margin-top: 14px; max-width: 230px;
+}
+
+.footer-bottom{
+  display: flex; justify-content: space-between;
+  gap: 14px; border-top: 1px solid rgb(120, 131, 107)
+  padding-top: 16px; margin-top: 28px;
+  font-size: .75rem;
+}
+.footer-bottom p { margin: 0;}
+
+.space-top {
+  margin-top: 24px;
+}
+.space-top-large {
+  margin-top: 32px;
+}
+
+.card a, .text-link {
+  color: rgb(38, 59, 46)
+}
+
+.card a:hover, .text-link:hover {
+  color: rgb(38, 59, 46)
+}
+
+.story-card .photo [
+  border-radius: 0;
+]
+
+@media (max-width: 900px){
+  .header-inner{
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 18px 0 9px;
+    gap: 8px;
+  }
+}
+
+.infocard-grid {
+  min-height: 0;
+}
+
+.infocard-image {
+padding: 26px 20px;
+}
+
+.format-visual .photo {
+  min-height: 300px;
+}
+
+.four-col {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.footer-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.footer-about{
+  grid-column: 1/ -1;
+}
+
+@media (max-width: 650px){
+  h1{
+    font-size: 2.3rem;
+  }
+}
+
+h2[
+  font-size: 1.7rem;
+]
+
+.wrap {
+  width: 90%
+}
+
+.main-nav {
+  gap: 5px;
+}
+
+.main-nav a {
+  font-size: 0.8rem;
+  padding: 7px 10px;
+}
+
+.infocard-grid,.split, .two-col, .three-col, .four-col, .timeline {
+  grid-template-columns: 1fr;
+}
+
+.infocard-grid {
+  padding: 12px;
+  border-radius: 18px;
+}
+
+.infocard-image {
+  padding: 22px 9px;
+}
+
+.format-visual .photo {
+  min-height: 260px;
+}
+
+.section{
+  padding: 42px 0;
+}
+
+.split {
+  gap: 20px
+}
+
+.split .photo {
+  min-height: 230px;
+}
+
+.split .photo-map {
+  min-height: 260px;
+}
+
+.stats {
+  grid-template-columns: 1fr;
+  padding: 10px 0;
+}
+
+.stat-card {
+  padding: 16px 20px;
+}
+
+.stat-card strong {
+  font-size: 1.65rem;
+}
+
+.food-web {
+  grid-template-columns: 1fr;
+}
+
+.food-web span {
+  transform: rotate(90deg);
+}
+
+.feature, .cta {
+  padding: 24px;
+}
+
+.footer-bottom {
+  flex-direction: column;
+}
+
+.site-header .brand-mark {
+  width: 50px;
+  height: 50px;
+}
+
+.footer-grid {
+  gap: 24px 14px;
+}
+
+.page-index .wrap {
+  gap: 8px;
 }
